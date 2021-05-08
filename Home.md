@@ -13,7 +13,9 @@ A Goodle search for 'php api' returns these articles.  They look great.  I plan 
 
 The second article is hard to follow.  There's not even a repo.  Going to the first now.  It's the same story.  Heading to YouTube. 
 
-[PHP REST API From Scratch](https://youtube.com/playlist?list=PLillGF-RfqbZ3_Xr8do7Q2R752xYrDRAo)  This looks OK.  At least there's a repo.  
+[PHP REST API From Scratch](https://youtube.com/playlist?list=PLillGF-RfqbZ3_Xr8do7Q2R752xYrDRAo)  This looks OK.  At least there's a repo.
+
+[LARAVEL | LUMEN - CONSUMING RESTFUL WEB APIs](https://youtube.com/playlist?list=PLCrHQ9zkkEIMB3Gbq_D2c8OKS_mEP_BWv)  This one looks good too.  It uses Laravel Lumen.  The job description requires use of a PHP framework so this is my top choice right now.  Laravel has been one of the more popular PHP frameworks.  
 
 
 
