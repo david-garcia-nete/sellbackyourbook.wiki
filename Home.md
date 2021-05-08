@@ -15,7 +15,7 @@ The second article is hard to follow.  There's not even a repo.  Going to the fi
 
 [PHP REST API From Scratch](https://youtube.com/playlist?list=PLillGF-RfqbZ3_Xr8do7Q2R752xYrDRAo)  This looks OK.  At least there's a repo.
 
-[LARAVEL | LUMEN - CONSUMING RESTFUL WEB APIs](https://youtube.com/playlist?list=PLCrHQ9zkkEIMB3Gbq_D2c8OKS_mEP_BWv)  This one looks good too.  It has a repo and it uses Laravel Lumen.  The job description requires use of a PHP framework so this is my top choice right now.  Laravel has been one of the more popular PHP frameworks.  
+I might use this to set up a database and get up and running.  Then I might check out some other tuts.  I might even go back to the ones above.  I might also try to make a version using Laravel Lumen.  
 
 
 
