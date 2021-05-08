@@ -11,6 +11,8 @@ I installed [Laminas API Tools](https://api-tools.getlaminas.org/).  It's the ne
 
 A Goodle search for 'php api' returns these articles.  They look great.  I plan to follow them for this project.  I'm going to start with the second one because it's an API about products.  That's more generic than the first which is about a person object API.  They are both important but the second will be more useful.  The second also has other tutorials related to eCommerce in PHP so I'll probably follow those next.
 
+The second article is hard to follow.  There's not even a repo.  Going to the first now.  
+
 
 
  
