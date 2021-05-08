@@ -3,5 +3,12 @@ I only have a few days before the interview so I need to whip up something reall
 
 The job description calls for use of eBay Web services so I'm going to see how I can incorporate them into my design.  I'm not finding sources on the internet to help me do this.  I'm going to skip with eBay Web services research and go straight to building a the app.  
 
+I installed [Laminas API Tools](https://api-tools.getlaminas.org/).  It's the new port of Apigility.  The installation was not as straightforward as I though it would be.  It looks like the project is falling part.  It wouldn't be choice of Web API.  I would choose Spring Boot these days but since this is a PHP job I'm applying to I need to look elsewhere.
+
+[Build a Simple REST API in PHP](https://developer.okta.com/blog/2019/03/08/simple-rest-api-php)
+[How To Create A Simple REST API in PHP? Step By Step Guide!](https://codeofaninja.com/2017/02/create-simple-rest-api-in-php.html)
+
+A Goodle search for 'php api' returns these articles.  They look great.  I plan to follow them for this project.  I'm going to start with the second one because it's an API about products.  That's more generic than the first which is about a person object API.  They are both important but the second will be more useful.  The second also has other tutorials related to eCommerce in PHP so I'll probably follow those next.
+
 
  
