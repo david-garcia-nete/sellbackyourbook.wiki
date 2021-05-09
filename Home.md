@@ -17,6 +17,10 @@ The second article is hard to follow.  There's not even a repo.  Going to the fi
 
 I might use this to set up a database and get up and running.  Then I might check out some other tuts.  I might even go back to the ones above.  I might also try to make a version using Laravel Lumen.  
 
+I'm up and running with the YouTube tutorial but I'm getting bored.  Now that I have a working environment set up I'm going back to the second article.  I have been a bit busy the past couple of days with family and I'm going to Maryland tomorrow so I only have a couple more days to work on this.  It's the thought that counts.  I'm going to do as much as I can and it's only going to be more kudos points for me.  Even if I don't finish this project.  
+
+
+
 
 
  
