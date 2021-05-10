@@ -19,6 +19,12 @@ I might use this to set up a database and get up and running.  Then I might chec
 
 I'm up and running with the YouTube tutorial but I'm getting bored.  Now that I have a working environment set up I'm going back to the second article.  
 
+I'm getting Error 1292 on column 'created' when I run the category table insertion script.  
+
+Error Code: 1292. Incorrect datetime value: '0000-00-00 00:00:00' for column 'created' at row 4
+
+I see some solutions online that say to update the config file.  It didn't work.  
+
 
 
 
