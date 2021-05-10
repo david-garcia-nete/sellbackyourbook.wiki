@@ -25,6 +25,7 @@ Error Code: 1292. Incorrect datetime value: '0000-00-00 00:00:00' for column 'cr
 
 I see some solutions online that say to update the config file.  It didn't work.  I just changed '0000-00-00 00:00:00' to '2000-01-01 00:00:00'.  That worked.  
 
+I'm going to read the Laravel Lumen documentation and try to set something up.  This will likely be the code I submit to this repository.  Then I'll develop it in to a product system according to the article above.  
 
 
 
