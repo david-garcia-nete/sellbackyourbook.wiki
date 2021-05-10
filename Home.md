@@ -23,7 +23,7 @@ I'm getting Error 1292 on column 'created' when I run the category table inserti
 
 Error Code: 1292. Incorrect datetime value: '0000-00-00 00:00:00' for column 'created' at row 4
 
-I see some solutions online that say to update the config file.  It didn't work.  
+I see some solutions online that say to update the config file.  It didn't work.  I just changed '0000-00-00 00:00:00' to '2000-01-01 00:00:00'.  That worked.  
 
 
 
