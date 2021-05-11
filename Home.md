@@ -27,6 +27,10 @@ I see some solutions online that say to update the config file.  It didn't work.
 
 I'm going to read the Laravel Lumen documentation and try to set something up.  This will likely be the code I submit to this repository.  Then I'll develop it in to a product system according to the article above.  
 
+[Building Ecommerce Website With PHP Lumen Laravel And Nuxtjs](https://webmobtuts.com/backend-development/building-ecommerce-website-with-php-lumen-laravel-and-nuxtjs/)
+
+This article is a fast forward of what I'm trying to do.  The only difference is that instead of selling the items your a buying them.  
+
 
 
 
