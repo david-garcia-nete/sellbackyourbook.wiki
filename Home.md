@@ -29,7 +29,7 @@ I'm going to read the Laravel Lumen documentation and try to set something up.  
 
 [Building Ecommerce Website With PHP Lumen Laravel And Nuxtjs](https://webmobtuts.com/backend-development/building-ecommerce-website-with-php-lumen-laravel-and-nuxtjs/)
 
-This article is a fast forward of what I'm trying to do.  The only difference is that instead of selling the items your a buying them.  
+This article is a fast forward of what I'm trying to do.  The only difference is that instead of selling the items you are buying them.  A few tweaks could turn this into a money store where you look for the items you want to sell, put them in your cart and checkout.  Once you send in the items you receive the money.    
 
 
 
