@@ -33,6 +33,9 @@ This article is a fast forward of what I'm trying to do.  The only difference is
 
 At this point I'm going to create two more repositories.  One for the back end and one for the front end.  I will link to them here.    
 
+[Let’s Develop an E-Commerce Application From Scratch Using Java and Spring](https://medium.com/javarevisited/lets-develop-an-ecommerce-application-from-scratch-using-java-and-spring-6dfac6ce5a9f)
+
+By the way.  This looks like a good resource for the same thing in Java.  
 
 
 
