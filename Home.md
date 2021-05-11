@@ -31,6 +31,8 @@ I'm going to read the Laravel Lumen documentation and try to set something up.  
 
 This article is a fast forward of what I'm trying to do.  The only difference is that instead of selling the items you are buying them.  A few tweaks could turn this into a money store where you look for the items you want to sell, put them in your cart and checkout.  Once you send in the items you receive the money.    
 
+At this point I'm going to create two more repositories.  One for the back end and one for the front end.  I will link to them here.    
+
 
 
 
