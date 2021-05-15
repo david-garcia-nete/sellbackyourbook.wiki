@@ -37,6 +37,10 @@ At this point I'm going to create two more repositories.  One for the back end a
 
 By the way.  This looks like a good resource for the same thing in Java.  
 
+I got the Lumen Web shop to work on my machine.  Now I would like to take it a step further and put it on AWS so I could show it to the team.  This article explains how to work with Apache and Nuxt.
+
+[How I deployed my Nuxt app on a rasberry pi](https://dev.to/thomas_ph35/how-i-deployed-my-nuxt-app-on-a-rasberry-pi-3apl)
+
 
 
  
