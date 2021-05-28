@@ -50,3 +50,5 @@ This is basically going to be my own version of the site.  I am free to keep thi
 Still I have the obligation to work on this proof of concept here on GitHub.  Whatever they choose to adopt from my work will get folded into the site.  By that time I will probably be focusing on their tasks only.  Still it's nice to have this little project.
 
 Actually I'm not sure how far this project is going to go.  I can work on it until my start date.  Then I will be working just for them.  I may do some experiments here on GitHub.  I may create more repos.  So until then I'm going to learn React and Lumen and try to create a relevant site using them.  
+
+I just bought [Modern React with Redux](https://www.udemy.com/share/101WcYAEoeeF1aQXQ=/) on Udemy.  I plan to watch this course and get familiar with React syntax before creating the React front end for the webmobtuts site.  
