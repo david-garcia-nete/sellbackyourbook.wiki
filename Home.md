@@ -41,6 +41,12 @@ I got the Lumen Web shop to work on my machine.  Now I would like to take it a s
 
 [How I deployed my Nuxt app on a rasberry pi](https://dev.to/thomas_ph35/how-i-deployed-my-nuxt-app-on-a-rasberry-pi-3apl)
 
+Well I got the job!  My work is not done here though.  I have a week or two before my first day and I want to hit the ground running.  I need to finish reading the Laravel Lumen documentation.  I should also learn React.  Luckily Udemy has a sale going on right now.  I might get one of each.  Once I'm good with these frameworks I should build my own eCommerce site from the ground up.  The webmobtuts article is great.  However the Nexus thing does not apply so I will need to build the front end using React.  
 
+I should take the React course first then.  I can modify the webmobtuts site to use React then I will be in business.  Then I can modify my proof of concept to look more like sellbackyourbook.com.  This is the goal of the proof of concept.  
 
- 
+This is basically going to be my own version of the site.  I am free to keep this open source.  The actual site code is not my property though.  When I am given the code I can not put it on GitHub.  If they wanted to do that they would have done it by now.  I will probably keep my own wiki for my development for them and just back it up.  I wont make it public because the business affairs are not mine to share.  
+
+Still I have the obligation to work on this proof of concept here on GitHub.  Whatever they choose to adopt from my work will get folded into the site.  By that time I will probably be focusing on their tasks only.  Still it's nice to have this little project.
+
+Actually I'm not sure how far this project is going to go.  I can work on it until my start date.  Then I will be working just for them.  I may do some experiments here on GitHub.  I may create more repos.  So until then I'm going to learn React and Lumen and try to create a relevant site using them.  
